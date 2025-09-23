@@ -1,0 +1,302 @@
+CADEIA DE BENCHMARKS - PESQUISA DE CENÁRIOS
+============================================================
+
+Benchmark: 5x5, prob_sujeira=0.1, repeticoes=5
+
+-- Agente Reativo --
+Movimentos (média): 37.60
+Movimentos (desvio padrão populacional): 8.36
+Tempo médio (s): 0.0001
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 11.40
+Movimentos (desvio padrão populacional): 5.95
+Tempo médio (s): 0.0000
+
+==================================================
+Benchmark: 5x5, prob_sujeira=0.2, repeticoes=5
+
+-- Agente Reativo --
+Movimentos (média): 32.40
+Movimentos (desvio padrão populacional): 7.23
+Tempo médio (s): 0.0001
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 12.60
+Movimentos (desvio padrão populacional): 2.58
+Tempo médio (s): 0.0000
+
+==================================================
+Benchmark: 5x5, prob_sujeira=0.3, repeticoes=5
+
+-- Agente Reativo --
+Movimentos (média): 42.80
+Movimentos (desvio padrão populacional): 6.14
+Tempo médio (s): 0.0001
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 19.20
+Movimentos (desvio padrão populacional): 6.76
+Tempo médio (s): 0.0000
+
+==================================================
+Benchmark: 10x10, prob_sujeira=0.1, repeticoes=5
+
+-- Agente Reativo --
+Movimentos (média): 156.00
+Movimentos (desvio padrão populacional): 30.89
+Tempo médio (s): 0.0007
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 45.80
+Movimentos (desvio padrão populacional): 7.19
+Tempo médio (s): 0.0002
+
+==================================================
+Benchmark: 10x10, prob_sujeira=0.2, repeticoes=5
+
+-- Agente Reativo --
+Movimentos (média): 179.60
+Movimentos (desvio padrão populacional): 12.29
+Tempo médio (s): 0.0010
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 71.60
+Movimentos (desvio padrão populacional): 2.94
+Tempo médio (s): 0.0004
+
+==================================================
+Benchmark: 10x10, prob_sujeira=0.3, repeticoes=5
+
+-- Agente Reativo --
+Movimentos (média): 182.80
+Movimentos (desvio padrão populacional): 11.07
+Tempo médio (s): 0.0010
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 98.60
+Movimentos (desvio padrão populacional): 10.87
+Tempo médio (s): 0.0005
+
+==================================================
+Benchmark: 20x20, prob_sujeira=0.1, repeticoes=5
+
+-- Agente Reativo --
+Movimentos (média): 759.40
+Movimentos (desvio padrão populacional): 13.92
+Tempo médio (s): 0.0092
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 178.60
+Movimentos (desvio padrão populacional): 14.33
+Tempo médio (s): 0.0027
+
+==================================================
+Benchmark: 20x20, prob_sujeira=0.2, repeticoes=5
+
+-- Agente Reativo --
+Movimentos (média): 771.60
+Movimentos (desvio padrão populacional): 16.62
+Tempo médio (s): 0.0099
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 269.80
+Movimentos (desvio padrão populacional): 32.39
+Tempo médio (s): 0.0045
+
+==================================================
+Benchmark: 20x20, prob_sujeira=0.3, repeticoes=5
+
+-- Agente Reativo --
+Movimentos (média): 779.60
+Movimentos (desvio padrão populacional): 7.17
+Tempo médio (s): 0.0097
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 363.60
+Movimentos (desvio padrão populacional): 10.61
+Tempo médio (s): 0.0060
+
+==================================================
+Benchmark: 50x50, prob_sujeira=0.1, repeticoes=3
+
+-- Agente Reativo --
+Movimentos (média): 4956.00
+Movimentos (desvio padrão populacional): 33.35
+Tempo médio (s): 1.2987
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 1143.67
+Movimentos (desvio padrão populacional): 46.76
+Tempo médio (s): 0.0926
+
+==================================================
+Benchmark: 50x50, prob_sujeira=0.2, repeticoes=3
+
+-- Agente Reativo --
+Movimentos (média): 4920.33
+Movimentos (desvio padrão populacional): 59.54
+Tempo médio (s): 0.3382
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 1802.67
+Movimentos (desvio padrão populacional): 19.48
+Tempo médio (s): 0.1572
+
+==================================================
+Benchmark: 50x10, prob_sujeira=0.1, repeticoes=5
+
+-- Agente Reativo --
+Movimentos (média): 873.20
+Movimentos (desvio padrão populacional): 84.48
+Tempo médio (s): 0.0098
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 246.20
+Movimentos (desvio padrão populacional): 12.89
+Tempo médio (s): 0.0043
+
+==================================================
+Benchmark: 50x10, prob_sujeira=0.2, repeticoes=5
+
+-- Agente Reativo --
+Movimentos (média): 946.40
+Movimentos (desvio padrão populacional): 36.73
+Tempo médio (s): 0.0131
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 384.20
+Movimentos (desvio padrão populacional): 14.84
+Tempo médio (s): 0.0068
+
+==================================================
+Benchmark: 100x20, prob_sujeira=0.1, repeticoes=3
+
+-- Agente Reativo --
+Movimentos (média): 3682.33
+Movimentos (desvio padrão populacional): 162.72
+Tempo médio (s): 0.1566
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 974.67
+Movimentos (desvio padrão populacional): 64.51
+Tempo médio (s): 0.0599
+
+==================================================
+Benchmark: 100x20, prob_sujeira=0.2, repeticoes=3
+
+-- Agente Reativo --
+Movimentos (média): 3962.67
+Movimentos (desvio padrão populacional): 6.24
+Tempo médio (s): 0.2154
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 1449.67
+Movimentos (desvio padrão populacional): 32.50
+Tempo médio (s): 0.0945
+
+==================================================
+Benchmark: 10x50, prob_sujeira=0.1, repeticoes=5
+
+-- Agente Reativo --
+Movimentos (média): 948.60
+Movimentos (desvio padrão populacional): 27.34
+Tempo médio (s): 0.0159
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 259.60
+Movimentos (desvio padrão populacional): 38.18
+Tempo médio (s): 0.0051
+
+==================================================
+Benchmark: 10x50, prob_sujeira=0.2, repeticoes=5
+
+-- Agente Reativo --
+Movimentos (média): 956.40
+Movimentos (desvio padrão populacional): 26.51
+Tempo médio (s): 0.0159
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 363.40
+Movimentos (desvio padrão populacional): 21.27
+Tempo médio (s): 0.0075
+
+==================================================
+Benchmark: 20x100, prob_sujeira=0.1, repeticoes=3
+
+-- Agente Reativo --
+Movimentos (média): 3799.67
+Movimentos (desvio padrão populacional): 95.45
+Tempo médio (s): 0.1877
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 947.00
+Movimentos (desvio padrão populacional): 8.29
+Tempo médio (s): 0.0673
+
+==================================================
+Benchmark: 20x100, prob_sujeira=0.2, repeticoes=3
+
+-- Agente Reativo --
+Movimentos (média): 3938.00
+Movimentos (desvio padrão populacional): 25.51
+Tempo médio (s): 0.2551
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 1431.33
+Movimentos (desvio padrão populacional): 22.13
+Tempo médio (s): 0.1077
+
+==================================================
+Benchmark: 100x100, prob_sujeira=0.1, repeticoes=2
+
+-- Agente Reativo --
+Movimentos (média): 19908.50
+Movimentos (desvio padrão populacional): 62.50
+Tempo médio (s): 4.9699
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 4644.00
+Movimentos (desvio padrão populacional): 46.00
+Tempo médio (s): 1.4089
+
+==================================================
+Benchmark: 100x100, prob_sujeira=0.2, repeticoes=2
+
+-- Agente Reativo --
+Movimentos (média): 19912.00
+Movimentos (desvio padrão populacional): 57.00
+Tempo médio (s): 5.4459
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 7024.00
+Movimentos (desvio padrão populacional): 6.00
+Tempo médio (s): 3.7789
+
+==================================================
+Benchmark: 20x20, prob_sujeira=0.5, repeticoes=5
+
+-- Agente Reativo --
+Movimentos (média): 786.40
+Movimentos (desvio padrão populacional): 8.09
+Tempo médio (s): 0.0106
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 516.20
+Movimentos (desvio padrão populacional): 3.37
+Tempo médio (s): 0.0096
+
+==================================================
+Benchmark: 50x50, prob_sujeira=0.5, repeticoes=3
+
+-- Agente Reativo --
+Movimentos (média): 4974.67
+Movimentos (desvio padrão populacional): 18.15
+Tempo médio (s): 0.4110
+
+-- Agente Orientado a Objetivos --
+Movimentos (média): 3210.67
+Movimentos (desvio padrão populacional): 34.42
+Tempo médio (s): 0.3508
+
+==================================================

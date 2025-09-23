@@ -1,41 +1,43 @@
 import random
 
 class Ambiente:
-    def __init__(self, width, height, dirt_probability=0.2):
-        self.width = width      # Largura do ambiente (número de colunas)
-        self.height = height    # Altura do ambiente (número de linhas)
-        # Gera o grid com sujeira baseada na probabilidade informada
-        self.grid = self._generate_grid(dirt_probability)
+    def __init__(self, largura, altura, prob_sujeira=0.2):
+        self.largura = largura      # Largura do ambiente (número de colunas)
+        self.altura = altura    # Altura do ambiente (número de linhas)
+        # Gera a grade com sujeira baseada na probabilidade informada
+        self.grade = self._gerar_grade(prob_sujeira)
 
-    def _generate_grid(self, dirt_probability):
+    def _gerar_grade(self, prob_sujeira):
         """
         Cria uma matriz (lista de listas) representando o ambiente,
-        onde cada célula tem uma chance de 'dirt_probability' de estar suja (True).
+        onde cada célula tem uma chance de 'prob_sujeira' de estar suja (True).
         """
         return [
-            [random.random() < dirt_probability for _ in range(self.width)]
-            for _ in range(self.height)
+            [random.random() < prob_sujeira for _ in range(self.largura)]
+            for _ in range(self.altura)
         ]
 
-    def is_dirty(self, x, y):
+    def esta_suja(self, x, y):
         """
         Retorna True se a célula (x, y) estiver suja, False caso contrário.
         """
-        return self.grid[y][x]
+        return self.grade[y][x]
 
-    def clean_cell(self, x, y):
+
+
+    def limpar_celula(self, x, y):
         """
         Limpa a célula (x, y), marcando como False (sem sujeira).
         """
-        self.grid[y][x] = False
+        self.grade[y][x] = False
 
-    def get_dirty_positions(self):
+    def obter_posicoes_sujas(self):
         """
         Retorna uma lista com as posições (x, y) de todas as células sujas.
         """
         return [
             (x, y)
-            for y in range(self.height)
-            for x in range(self.width)
-            if self.grid[y][x]
+            for y in range(self.altura)
+            for x in range(self.largura)
+            if self.grade[y][x]
         ]
